@@ -1,0 +1,292 @@
+{
+  "nav": {
+    "work": "Work",
+    "experience": "Experience",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Menu",
+    "back": "Back",
+    "beyond": "Beyond"
+  },
+  "hero": {
+    "location": "Prague, Czechia — Open to relocation",
+    "descriptionPre": "Shipping AI-driven software at Buinsoft in Prague —",
+    "descriptionHighlight1": "LLMs & automation",
+    "descriptionMid": "where others use boilerplate. Data Science undergrad at UOC. Full-stack roots in",
+    "descriptionHighlight2": "Angular, Spring Boot & React",
+    "cta": "Selected Work",
+    "ctaSecondary": "Experience",
+    "scroll": "Scroll",
+    "siteTag": "anderolivos.com — 2025"
+  },
+  "projects": {
+    "sectionLabel": "Selected Work",
+    "title": "Projects",
+    "countSuffix": "Projects",
+    "featured": "Featured",
+    "viewCaseStudy": "View Case Study",
+    "items": {
+      "runffee": {
+        "role": "Team Lead",
+        "description": "Web app that motivates people to run — solo or in groups — and rewards activity with discounts at nearby cafés. Led a team of 4 across 6 weeks: task allocation, sprint reviews, final defense. Praised by professors for originality and design."
+      },
+      "padelrank": {
+        "role": "Solo Developer",
+        "description": "Social ranking platform for padel — built because I play the sport and the tools I wanted didn't exist. Players rate each other with 1–5 stars, generating dynamic rankings by category. Full admin dashboard with KPIs, category analytics, and content moderation."
+      },
+      "buinsoft": {
+        "role": "Developer · Erasmus+",
+        "description": "AI-assisted web solutions built during Erasmus+ internship at Buinsoft, Prague. Shipping efficient products using LLMs, AI agents, and automation platforms — rethinking the traditional build process from the ground up."
+      }
+    }
+  },
+  "experience": {
+    "sectionLabel": "Professional Track",
+    "title": "Experience",
+    "countSuffix": "Positions",
+    "current": "Current",
+    "jobs": {
+      "buinsoft": {
+        "role": "AI & Web Developer Intern",
+        "location": "Prague, Czechia · Hybrid",
+        "type": "Erasmus+ Internship",
+        "description": "Erasmus+ internship building smart web and database solutions. Instead of traditional manual coding, I design and ship using modern AI agents, LLMs, and automation platforms — faster cycles, leaner codebases, higher output. Working directly on client-facing products and internal tooling."
+      },
+      "scalpers": {
+        "role": "IT Support Intern & E-commerce Ops",
+        "location": "Seville, Spain · On-site",
+        "type": "FP Dual + Part-time · 7 months",
+        "description": "Two-phase role at a premium fashion brand (100M€+ revenue). First as IT intern: configured and maintained store hardware — PDA terminals, TPV systems, RFID readers, laptops — and handled hardware/software incidents for retail stores and HQ. Then joined the E-commerce department, working with ERP platforms (Odoo, Madre) and supporting customer operations."
+      },
+      "nh": {
+        "role": "Hospitality Professional",
+        "location": "Seville, Spain · On-site",
+        "type": "Part-time · 4.5 years",
+        "description": "Long-term role that built the foundations I use every day in tech: working under pressure, clear communication, empathy-first problem solving. The kind of soft skills no bootcamp teaches."
+      }
+    }
+  },
+  "skills": {
+    "sectionLabel": "Capabilities & Formation",
+    "title": "Skills & Education",
+    "hardSkillsLabel": "Hard Skills",
+    "softSkillsLabel": "Soft Skills",
+    "languagesLabel": "Languages",
+    "educationLabel": "Education",
+    "beyondCodeLabel": "Beyond Code",
+    "hardSkills": [
+      "Angular / React / Next.js",
+      "Spring Boot (Java 21)",
+      "TypeScript / JavaScript",
+      "Python",
+      "SQL · PostgreSQL · MySQL",
+      "REST APIs / WebSockets",
+      "Docker / Git / CI-CD",
+      "AI Agents / LLMs / Claude API",
+      "HTML5 / CSS / Tailwind",
+      "PHP / Oracle DB",
+      "Network Admin (ASIR)",
+      "Odoo ERP"
+    ],
+    "softSkills": [
+      "Technical leadership",
+      "Cross-team communication",
+      "Problem-solving under pressure",
+      "Adaptability",
+      "Documentation discipline"
+    ],
+    "languages": [
+      { "name": "Spanish", "level": "Native" },
+      { "name": "English", "level": "B2 · Cambridge Certificate" }
+    ],
+    "beyondCode": [
+      "Padel (competitive player)",
+      "Photography — advanced course",
+      "Books: psychology, philosophy, self-dev",
+      "Cooking",
+      "Learning guitar & juggling"
+    ],
+    "education": [
+      {
+        "degree": "B.Sc. Data Science",
+        "institution": "Universitat Oberta de Catalunya (UOC)",
+        "year": "Feb 2026 — 2028",
+        "note": "In progress",
+        "honor": false,
+        "current": true
+      },
+      {
+        "degree": "DAW — Web Application Development",
+        "institution": "EPSF Ntra. Sra. de los Reyes",
+        "year": "2024 — 2026",
+        "note": "Distinction (Top Grade)",
+        "honor": true,
+        "current": true
+      },
+      {
+        "degree": "ASIR — Sys. Admin & Networks",
+        "institution": "IES Antonio Machado",
+        "year": "2022 — 2024",
+        "note": "Distinction (Top Grade)",
+        "honor": true,
+        "current": false
+      }
+    ],
+    "stats": [
+      { "value": "2×", "label": "Distinction (Top Grade)" },
+      { "value": "B2", "label": "Cambridge English" },
+      { "value": "3+", "label": "Years in Tech" },
+      { "value": "∞", "label": "Still learning" }
+    ],
+    "active": "Active"
+  },
+  "beyondCode": {
+    "sectionLabel": "The Human Side",
+    "title": "Beyond Code",
+    "readingLabel": "Currently Reading",
+    "readingTitle": "The Spirit of Hope",
+    "readingAuthor": "Byung-Chul Han",
+    "padelLabel": "Padel Idol",
+    "padelName": "Agustín Tapia",
+    "padelNote": "World No. 1",
+    "dishLabel": "Favorite Dish",
+    "dishName": "Lomo Saltado",
+    "dishNote": "Peruvian classic",
+    "photosLabel": "Through My Lens",
+    "interestsLabel": "What I'm Into",
+    "interests": ["Padel", "Photography", "Guitar", "Cooking", "Books"],
+    "spiritText": "Ask me about plans and it depends on my mood — a blanket and Harry Potter on a rainy day, or halfway up a mountain by noon. I have this thing about wanting to learn everything at once: guitar, photography, cooking... the list keeps growing."
+  },
+  "footer": {
+    "sectionLabel": "Let's Connect",
+    "headlinePre": "Have a project in mind?",
+    "headlineAccent": "Let's build",
+    "headlinePost": "something real.",
+    "cta": "Get In Touch",
+    "downloadCv": "Download CV",
+    "contactLabel": "Contact",
+    "socialLabel": "Social",
+    "cvLabel": "CV",
+    "cvEn": "English version",
+    "cvEs": "Spanish version",
+    "builtWith": "Built with Next.js · Tailwind · Framer Motion"
+  },
+  "pages": {
+    "runffee": {
+      "badge1": "DAW Final Project",
+      "tagline": "A web app that turns running into a social habit — and rewards it with coffee. Integrated with Strava, powered by WebSockets for live group sessions, and defended to professors who called it",
+      "taglineAccent": "original, well-designed, and well-built",
+      "taglineEnd": ".",
+      "githubBtn": "GitHub",
+      "overviewLabel": "Overview",
+      "overview1": "Runffee was my final project for the DAW degree — built over 6 weeks with a team of 4. The idea: make running social and rewarding. You complete a run (tracked via Strava), and the app generates a discount coupon for a partner café near your route.",
+      "overview2": "Beyond the concept, what made this project stand out was the technical depth: real-time group sessions via WebSockets, full JWT authentication, cloud-hosted database on Render, and a clean Angular frontend deployed to Hostinger.",
+      "overview3": "As team lead, I was responsible for the full architecture decision, keeping the team on track, and making sure the final demo actually worked under professor pressure. It did.",
+      "stackLabel": "Stack",
+      "featuresLabel": "Key Features",
+      "galleryLabel": "Screens",
+      "learnedLabel": "What I Learned",
+      "learned1": "Leading a dev team is a different skill set from writing good code. The hardest part wasn't the WebSocket implementation — it was making sure everyone knew what they were building, why, and when.",
+      "learned2": "This project also taught me the value of a clear architecture decision upfront. Choosing Spring Boot + Angular was deliberate: we wanted the backend to be solid and the frontend to be maintainable across 4 people with different levels of experience.",
+      "learned3": "Working with external APIs (Strava) in a time-constrained project means building safe fallbacks early. I learned to design for failure first.",
+      "features": [
+        {
+          "title": "Strava Integration",
+          "description": "Connected users' workout data via Strava API — activity tracking flows directly into the reward logic, so only real runs earn café discounts."
+        },
+        {
+          "title": "Real-time WebSockets",
+          "description": "Group running sessions use WebSockets for live coordination — participants see each other join, the run start countdown, and session state in real time."
+        },
+        {
+          "title": "JWT Auth Flow",
+          "description": "Full authentication system with Spring Security + JWT. Token issuance, refresh, and route protection on both frontend and backend."
+        },
+        {
+          "title": "Team Leadership",
+          "description": "Led a team of 4 developers across 6 weeks. Defined the architecture, assigned tasks by strength, ran sprint reviews, and presented the final defense — which received praise from professors for originality and polish."
+        }
+      ],
+      "navNext": "Next: PadelRank",
+      "navAllProjects": "All Projects"
+    },
+    "padelrank": {
+      "badge1": "Personal Project",
+      "tagline": "A social ranking platform for padel built because official rankings only count tournament points — PadelRank captures what fans actually think: technique, charisma, evolution. Community-driven, opinion-based, built with genuine passion for the sport.",
+      "githubBtn": "GitHub",
+      "overviewLabel": "Overview",
+      "overview1": "PadelRank is an interactive web platform for the padel community. Instead of tournament-based rankings, it generates dynamic rankings from user reviews — players rate each other 1 to 5 stars, with text reviews, for professionals and amateurs alike.",
+      "overview2": "The system enforces vote uniqueness at the data layer: one user, one rating per player, no exceptions. This keeps the rankings honest. Players can be searched and filtered by category — Premier Padel, 1st Division, 2nd Division, and more.",
+      "overview3": "I built this solo, from MySQL schema to UI, because I play padel competitively and wanted a platform that reflected the community's opinion — not just medal counts. Every domain detail is baked in, not bolted on.",
+      "stackLabel": "Stack",
+      "featuresLabel": "Key Features",
+      "galleryLabel": "Screens",
+      "learnedLabel": "What I Learned",
+      "learned1": "Building with Symfony taught me the value of a structured, convention-driven framework. Doctrine ORM's query optimization forced me to think about access patterns early — schema design done right upfront saves hours of refactoring.",
+      "learned2": "The admin dashboard was the most interesting challenge: aggregating live KPIs (total players, total reviews, MVP detection) in real time required careful database query design. I learned a lot about efficient GROUP BY and subquery patterns in MySQL.",
+      "features": [
+        {
+          "title": "Star Rating System",
+          "description": "Registered users rate players 1–5 stars with optional text reviews. Ratings feed directly into dynamic ranking calculations — the platform surfaces who the community actually values most."
+        },
+        {
+          "title": "Vote Integrity",
+          "description": "Each user can rate a specific player only once. Enforced at both the application and database level — no duplicate votes, no ranking manipulation."
+        },
+        {
+          "title": "Category Filtering",
+          "description": "Players are organized by competitive tier: Premier Padel, 1st Division, 2nd Division, and more. The search and filter UI lets users browse by category and find exactly who they're looking for."
+        },
+        {
+          "title": "Admin Dashboard",
+          "description": "Full analytics panel showing total players, review volume, MVP detection, satisfaction by category, and top performers ranked by average rating. Content moderation tools for managing reviews and profiles."
+        }
+      ],
+      "navPrev": "Prev: Runffee",
+      "navNext": "Next: Buinsoft"
+    },
+    "buinsoft": {
+      "badge1": "Erasmus+ Internship",
+      "tagline": "AI-assisted web and database development at Buinsoft Technology in Prague. The premise: use LLMs, AI agents, and automation platforms to ship better software faster — not as a gimmick, but as a genuine workflow shift.",
+      "confidentialNote": "This internship is ongoing. Specific client project details are kept confidential. This page describes my approach, tooling, and what I've built in general terms.",
+      "confidentialLabel": "Note:",
+      "overviewLabel": "Overview",
+      "overview1": "Buinsoft is a software consultancy in Prague. As an Erasmus+ intern, I joined their development team working directly on client products — web applications, database solutions, and internal tools.",
+      "overview2": "The defining characteristic of this role is the approach to development: we use modern AI agents, LLMs, and automation platforms as core tools — not as assistants but as collaborators in the build process. This changes the pace and scope of what's possible significantly.",
+      "overview3": "The result: leaner codebases, faster iteration, and more time spent on architecture and product thinking rather than boilerplate.",
+      "toolingLabel": "Tooling",
+      "featuresLabel": "What I'm doing",
+      "aiLabel": "On AI-driven dev",
+      "ai1": "There's a version of this that's just hype — prompt an LLM, paste the output, call it done. That's not what this is. The skill is knowing what to ask for, how to evaluate the output, and when to push back.",
+      "ai2": "The developers who will thrive in the next 5 years aren't the ones who ignore AI, and they're not the ones who outsource their thinking to it. They're the ones who build a mental model of what these tools are good at, and use them precisely there.",
+      "ai3": "That's what I'm developing here. A working understanding of AI-assisted development as a production discipline, not a demo skill.",
+      "ctaTitle": "Interested in this approach?",
+      "ctaText": "I'm open to discussing how AI-assisted development fits into your team's workflow. Let's talk.",
+      "ctaBtn": "Get in touch",
+      "features": [
+        {
+          "title": "AI-First Development",
+          "description": "Instead of writing boilerplate manually, I use AI agents and LLMs to generate, review, and refine code at a pace that traditional methods can't match. The output quality is higher, the iteration cycles are shorter."
+        },
+        {
+          "title": "Automation Pipelines",
+          "description": "Built automated workflows that reduce repetitive manual tasks for the team — connecting tools, normalizing data, and triggering actions without human intervention at each step."
+        },
+        {
+          "title": "Database Solutions",
+          "description": "Designed and implemented database schemas and query layers for client-facing products. Focus on correctness and query efficiency from the start."
+        },
+        {
+          "title": "Erasmus+ Context",
+          "description": "This is not a remote side project — I relocated to Prague for this internship, work hybrid from the Buinsoft office, and am embedded in the actual product team. Real deadlines, real clients."
+        }
+      ],
+      "navPrev": "Prev: PadelRank",
+      "navHome": "Back to Home"
+    },
+    "common": {
+      "back": "Back",
+      "allProjects": "All Projects"
+    }
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "nav": {
+    "work": "Trabajo",
+    "experience": "Experiencia",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "menu": "Menú",
+    "back": "Atrás",
+    "beyond": "Más allá"
+  },
+  "hero": {
+    "location": "Praga, República Checa — Abierto a la reubicación",
+    "descriptionPre": "Desarrollando software con IA en Buinsoft, Praga —",
+    "descriptionHighlight1": "LLMs y automatización",
+    "descriptionMid": "donde otros usan boilerplate. Estudiante de Ciencia de Datos en la UOC. Base full-stack en",
+    "descriptionHighlight2": "Angular, Spring Boot y React",
+    "cta": "Trabajos seleccionados",
+    "ctaSecondary": "Experiencia",
+    "scroll": "Scroll",
+    "siteTag": "anderolivos.com — 2025"
+  },
+  "projects": {
+    "sectionLabel": "Trabajos seleccionados",
+    "title": "Proyectos",
+    "countSuffix": "Proyectos",
+    "featured": "Destacado",
+    "viewCaseStudy": "Ver estudio de caso",
+    "items": {
+      "runffee": {
+        "role": "Jefe de equipo",
+        "description": "Aplicación web que motiva a la gente a correr —individualmente o en grupo— y recompensa la actividad con descuentos en cafeterías cercanas. Lideré un equipo de 4 personas durante 6 semanas: asignación de tareas, revisiones de sprint y defensa final. Recibí elogios de mis profesores por mi originalidad y diseño."
+      },
+      "padelrank": {
+        "role": "Desarrollador independiente",
+        "description": "Plataforma de ranking social para pádel — construida porque juego el deporte y las herramientas que quería no existían. Los jugadores se valoran entre sí con estrellas del 1 al 5, generando rankings dinámicos por categoría. Panel de administración completo con KPIs, análisis por categoría y moderación de contenido."
+      },
+      "buinsoft": {
+        "role": "Desarrollador · Erasmus+",
+        "description": "Soluciones web con asistencia de IA desarrolladas durante una pasantía Erasmus+ en Buinsoft, Praga. Lanzamiento de productos eficientes mediante modelos de lógica de negocio (LLM), agentes de IA y plataformas de automatización: una reinvención del proceso de desarrollo tradicional desde cero."
+      }
+    }
+  },
+  "experience": {
+    "sectionLabel": "Trayectoria profesional",
+    "title": "Experiencia",
+    "countSuffix": "Puestos",
+    "current": "Actual",
+    "jobs": {
+      "buinsoft": {
+        "role": "Becario/a de IA y desarrollo web",
+        "location": "Praga, República Checa · Híbrido",
+        "type": "Prácticas Erasmus+",
+        "description": "Prácticas Erasmus+ en el desarrollo de soluciones web y de bases de datos inteligentes. En lugar de la codificación manual tradicional, diseño e implemento utilizando agentes de IA modernos, modelos de lógica de negocio (LLM) y plataformas de automatización: ciclos más rápidos, bases de código más optimizadas y mayor productividad. Trabajo directamente en productos para clientes y herramientas internas."
+      },
+      "scalpers": {
+        "role": "Becario/a de Soporte Informático y Operaciones de Comercio Electrónico",
+        "location": "Sevilla, España · En el lugar",
+        "type": "FP Dual + Tiempo parcial · 7 meses",
+        "description": "Experiencia laboral en dos fases en una marca de moda de alta gama (más de 100 millones de euros en ingresos). Primero, como becario de informática: configuré y mantuve el hardware de las tiendas (terminales PDA, sistemas TPV, lectores RFID, portátiles) y gestioné incidencias de hardware y software tanto en las tiendas como en la sede central. Posteriormente, me incorporé al departamento de comercio electrónico, donde trabajé con plataformas ERP (Odoo, Madre) y presté soporte a las operaciones de atención al cliente."
+      },
+      "nh": {
+        "role": "Profesional de la hostelería",
+        "location": "Sevilla, España · En el lugar",
+        "type": "Tiempo parcial · 4,5 años",
+        "description": "Un puesto de larga duración que me proporcionó las bases que utilizo a diario en el sector tecnológico: trabajar bajo presión, comunicarme con claridad y resolver problemas con empatía. El tipo de habilidades interpersonales que ningún curso intensivo enseña."
+      }
+    }
+  },
+  "skills": {
+    "sectionLabel": "Capacidades y formación",
+    "title": "Habilidades y educación",
+    "hardSkillsLabel": "Habilidades duras",
+    "softSkillsLabel": "Habilidades blandas",
+    "languagesLabel": "Idiomas",
+    "educationLabel": "Educación",
+    "beyondCodeLabel": "Más allá del código",
+    "hardSkills": [
+      "Angular / React / Next.js",
+      "Spring Boot (Java 21)",
+      "TypeScript / JavaScript",
+      "Python",
+      "SQL · PostgreSQL · MySQL",
+      "API REST / WebSockets",
+      "Docker / Git / CI/CD",
+      "Agentes de IA / LLM / API de Claude",
+      "HTML5 / CSS / Tailwind",
+      "PHP / Base de datos Oracle",
+      "Administrador de red (ASIR)",
+      "Odoo ERP"
+    ],
+    "softSkills": [
+      "Liderazgo técnico",
+      "Comunicación entre equipos",
+      "Resolución de problemas bajo presión",
+      "Adaptabilidad",
+      "Disciplina de la documentación"
+    ],
+    "languages": [
+      {
+        "name": "Español",
+        "level": "Nativo"
+      },
+      {
+        "name": "Inglés",
+        "level": "B2 · Certificado de Cambridge"
+      }
+    ],
+    "beyondCode": [
+      "Pádel (jugador competitivo)",
+      "Fotografía: curso avanzado",
+      "Libros: psicología, filosofía, desarrollo personal",
+      "Cocina",
+      "Aprender a tocar la guitarra y hacer malabares"
+    ],
+    "education": [
+      {
+        "degree": "Licenciatura en Ciencias de Datos",
+        "institution": "Universitat Oberta de Catalunya (UOC)",
+        "year": "Febrero de 2026 - 2028",
+        "note": "En curso",
+        "honor": false,
+        "current": true
+      },
+      {
+        "degree": "DAW — Desarrollo de aplicaciones web",
+        "institution": "EPSF Ntra. Sra. de los Reyes",
+        "year": "2024-2026",
+        "note": "Matrícula de Honor",
+        "honor": true,
+        "current": true
+      },
+      {
+        "degree": "ASIR — Administración de sistemas y redes",
+        "institution": "IES Antonio Machado",
+        "year": "2022-2024",
+        "note": "Matrícula de Honor",
+        "honor": true,
+        "current": false
+      }
+    ],
+    "stats": [
+      {
+        "value": "2×",
+        "label": "Matrícula de Honor"
+      },
+      {
+        "value": "B2",
+        "label": "Inglés de Cambridge"
+      },
+      {
+        "value": "3+",
+        "label": "Años en tecnología"
+      },
+      {
+        "value": "∞",
+        "label": "Todavía estoy aprendiendo"
+      }
+    ],
+    "active": "Activo"
+  },
+  "beyondCode": {
+    "sectionLabel": "El lado humano",
+    "title": "Más allá del código",
+    "readingLabel": "Leyendo ahora",
+    "readingTitle": "El espíritu de la esperanza",
+    "readingAuthor": "Byung-Chul Han",
+    "padelLabel": "Ídolo del pádel",
+    "padelName": "Agustín Tapia",
+    "padelNote": "Número 1 del mundo",
+    "dishLabel": "Plato favorito",
+    "dishName": "Lomo Saltado",
+    "dishNote": "Clásico peruano",
+    "photosLabel": "A través de mi objetivo",
+    "interestsLabel": "Mis intereses",
+    "interests": ["Pádel", "Fotografía", "Guitarra", "Cocina", "Libros"],
+    "spiritText": "Si me preguntas por un plan, depende del mood — mantita y Harry Potter en un día de lluvia, o a mitad de una montaña antes del mediodía. Tengo esa manía de querer aprenderlo todo a la vez: guitarra, fotografía, cocina... la lista no para de crecer."
+  },
+  "footer": {
+    "sectionLabel": "Conectemos",
+    "headlinePre": "¿Tienes algún proyecto en mente?",
+    "headlineAccent": "Construyamos",
+    "headlinePost": "algo real.",
+    "cta": "Ponte en contacto",
+    "downloadCv": "Descargar CV",
+    "contactLabel": "Contacto",
+    "socialLabel": "Social",
+    "cvLabel": "CV",
+    "cvEn": "Versión en inglés",
+    "cvEs": "Versión en español",
+    "builtWith": "Desarrollado con Next.js · Tailwind · Framer Motion"
+  },
+  "pages": {
+    "runffee": {
+      "badge1": "Proyecto final de DAW",
+      "tagline": "Una aplicación web que convierte correr en un hábito social y lo recompensa con café. Integrada con Strava, impulsada por WebSockets para sesiones grupales en vivo y defendida ante profesores que la llamaron",
+      "taglineAccent": "Original, bien diseñado y bien construido.",
+      "taglineEnd": ".",
+      "githubBtn": "GitHub",
+      "overviewLabel": "Descripción general",
+      "overview1": "Runffee fue mi proyecto final de la carrera de Diseño de Software de Aplicación Digital (DAW), desarrollado en seis semanas con un equipo de cuatro personas. La idea: hacer que correr sea una actividad social y gratificante. Al completar una carrera (que se registra con Strava), la aplicación genera un cupón de descuento para una cafetería asociada cerca de tu ruta.",
+      "overview2": "Más allá del concepto, lo que hizo que este proyecto destacara fue su profundidad técnica: sesiones grupales en tiempo real a través de WebSockets, autenticación JWT completa, base de datos alojada en la nube en Render y una interfaz de usuario limpia de Angular implementada en Hostinger.",
+      "overview3": "Como líder del equipo, fui responsable de la decisión final sobre la arquitectura, de mantener al equipo enfocado y de asegurarme de que la demostración final funcionara correctamente bajo la presión del profesor. Y funcionó.",
+      "stackLabel": "Stack",
+      "featuresLabel": "Características principales",
+      "galleryLabel": "Pantallas",
+      "learnedLabel": "Lo que aprendí",
+      "learned1": "Liderar un equipo de desarrollo requiere habilidades distintas a las de escribir buen código. Lo más difícil no fue la implementación de WebSocket, sino asegurarse de que todos supieran qué estaban creando, por qué y cuándo.",
+      "learned2": "Este proyecto también me enseñó el valor de tomar una decisión arquitectónica clara desde el principio. Elegir Spring Boot + Angular fue una decisión deliberada: queríamos que el backend fuera sólido y que el frontend fuera mantenible por cuatro personas con diferentes niveles de experiencia.",
+      "learned3": "Trabajar con API externas (Strava) en un proyecto con plazos ajustados implica crear soluciones alternativas seguras desde el principio. Aprendí a diseñar pensando primero en los fallos.",
+      "features": [
+        {
+          "title": "Integración con Strava",
+          "description": "Los datos de entrenamiento de los usuarios conectados se obtienen a través de la API de Strava: el seguimiento de la actividad se integra directamente en la lógica de recompensas, por lo que solo las carreras reales generan descuentos en la cafetería."
+        },
+        {
+          "title": "WebSockets en tiempo real",
+          "description": "Las sesiones de carrera en grupo utilizan WebSockets para la coordinación en directo: los participantes ven cómo se unen los demás, la cuenta atrás para el inicio de la carrera y el estado de la sesión en tiempo real."
+        },
+        {
+          "title": "Flujo de autenticación JWT",
+          "description": "Sistema de autenticación completo con Spring Security + JWT. Emisión, actualización y protección de rutas de tokens tanto en el frontend como en el backend."
+        },
+        {
+          "title": "Liderazgo de equipo",
+          "description": "Lideré un equipo de 4 desarrolladores durante 6 semanas. Definí la arquitectura, asigné tareas según las fortalezas de cada uno, realicé revisiones de sprint y presenté la defensa final, que recibió elogios de los profesores por su originalidad y calidad."
+        }
+      ],
+      "navNext": "Siguiente: PadelRank",
+      "navAllProjects": "Todos los proyectos"
+    },
+    "padelrank": {
+      "badge1": "Proyecto personal",
+      "tagline": "Una plataforma de ranking social para pádel construida porque los rankings oficiales solo cuentan puntos de torneo — PadelRank captura lo que los aficionados realmente piensan: técnica, carisma, evolución. Impulsada por la comunidad, basada en opiniones, construida con auténtica pasión por el deporte.",
+      "githubBtn": "GitHub",
+      "overviewLabel": "Descripción general",
+      "overview1": "PadelRank es una plataforma web interactiva para la comunidad del pádel. En lugar de rankings basados en torneos, genera rankings dinámicos a partir de reseñas de usuarios — los jugadores se valoran entre sí del 1 al 5 estrellas, con reseñas de texto, para profesionales y amateurs.",
+      "overview2": "El sistema garantiza la unicidad del voto a nivel de datos: un usuario, una valoración por jugador, sin excepciones. Los jugadores se pueden buscar y filtrar por categoría — Premier Padel, 1ª División, 2ª División y más.",
+      "overview3": "Lo construí yo solo, desde el esquema MySQL hasta la interfaz, porque juego al pádel de forma competitiva y quería una plataforma que reflejara la opinión de la comunidad — no solo los palmarés. Cada detalle del dominio está integrado, no añadido a posteriori.",
+      "stackLabel": "Stack",
+      "featuresLabel": "Características principales",
+      "galleryLabel": "Pantallas",
+      "learnedLabel": "Lo que aprendí",
+      "learned1": "Trabajar con Symfony me enseñó el valor de un framework estructurado y orientado a convenciones. El ORM Doctrine me obligó a pensar en los patrones de acceso desde el principio — un diseño de esquema correcto ahorra horas de refactorización.",
+      "learned2": "El panel de administración fue el reto más interesante: agregar KPIs en tiempo real (total de jugadores, total de reseñas, detección del MVP) requirió un diseño cuidadoso de consultas. Aprendí mucho sobre patrones eficientes de GROUP BY y subconsultas en MySQL.",
+      "features": [
+        {
+          "title": "Sistema de valoración por estrellas",
+          "description": "Los usuarios registrados valoran a los jugadores del 1 al 5 con reseñas opcionales. Las valoraciones alimentan directamente los cálculos de ranking dinámico — la plataforma muestra a quién realmente valora más la comunidad."
+        },
+        {
+          "title": "Integridad del voto",
+          "description": "Cada usuario solo puede valorar a un jugador específico una vez. Aplicado tanto a nivel de aplicación como de base de datos — sin votos duplicados, sin manipulación de rankings."
+        },
+        {
+          "title": "Filtrado por categorías",
+          "description": "Los jugadores están organizados por nivel competitivo: Premier Padel, 1ª División, 2ª División y más. La interfaz de búsqueda y filtrado permite navegar por categoría y encontrar exactamente a quien se busca."
+        },
+        {
+          "title": "Panel de administración",
+          "description": "Panel de análisis completo con total de jugadores, volumen de reseñas, detección de MVP, satisfacción por categoría y mejores jugadores por media. Herramientas de moderación para gestionar reseñas y perfiles."
+        }
+      ],
+      "navPrev": "Anterior: Runffee",
+      "navNext": "Siguiente: Buinsoft"
+    },
+    "buinsoft": {
+      "badge1": "Prácticas Erasmus+",
+      "tagline": "Desarrollo web y de bases de datos asistido por IA en Buinsoft Technology, Praga. La premisa: utilizar modelos de aprendizaje automático, agentes de IA y plataformas de automatización para lanzar software de mayor calidad con mayor rapidez; no como una simple estrategia de marketing, sino como un cambio real en el flujo de trabajo.",
+      "confidentialNote": "Esta pasantía está en curso. Los detalles específicos de los proyectos de los clientes se mantienen confidenciales. Esta página describe mi enfoque, las herramientas que utilizo y lo que he desarrollado en términos generales.",
+      "confidentialLabel": "Nota:",
+      "overviewLabel": "Descripción general",
+      "overview1": "Buinsoft es una consultora de software con sede en Praga. Como becario Erasmus+, me uní a su equipo de desarrollo, donde trabajé directamente en productos para clientes: aplicaciones web, soluciones de bases de datos y herramientas internas.",
+      "overview2": "La característica que define este rol es el enfoque de desarrollo: utilizamos agentes de IA modernos, modelos de lógica de negocio (LLM) y plataformas de automatización como herramientas principales, no como asistentes, sino como colaboradores en el proceso de creación. Esto cambia significativamente el ritmo y el alcance de lo que es posible.",
+      "overview3": "El resultado: bases de código más optimizadas, iteraciones más rápidas y más tiempo dedicado a la arquitectura y al pensamiento del producto en lugar de a código repetitivo.",
+      "toolingLabel": "Herramientas",
+      "featuresLabel": "Lo que estoy haciendo",
+      "aiLabel": "Sobre el desarrollo impulsado por IA",
+      "ai1": "Existe una versión de esto que es pura publicidad: se solicita un LLM, se pega el resultado y listo. Pero no se trata de eso. La clave está en saber qué preguntar, cómo evaluar el resultado y cuándo cuestionar.",
+      "ai2": "Los desarrolladores que triunfarán en los próximos 5 años no son los que ignoran la IA ni los que delegan su capacidad de razonamiento en ella. Son los que construyen un modelo mental de las fortalezas de estas herramientas y las utilizan precisamente para eso.",
+      "ai3": "Eso es lo que estoy desarrollando aquí. Un conocimiento práctico del desarrollo asistido por IA como disciplina de producción, no como una habilidad para demostraciones.",
+      "ctaTitle": "¿Te interesa este enfoque?",
+      "ctaText": "Estoy dispuesto a conversar sobre cómo el desarrollo asistido por IA se integra en el flujo de trabajo de su equipo. Hablemos.",
+      "ctaBtn": "Ponte en contacto",
+      "features": [
+        {
+          "title": "Desarrollo con prioridad en la IA",
+          "description": "En lugar de escribir código repetitivo manualmente, utilizo agentes de IA y modelos de lenguaje natural (LLM) para generar, revisar y refinar código a un ritmo que los métodos tradicionales no pueden igualar. La calidad del resultado es superior y los ciclos de iteración son más cortos."
+        },
+        {
+          "title": "Canalizaciones de automatización",
+          "description": "Se crearon flujos de trabajo automatizados que reducen las tareas manuales repetitivas del equipo: conectar herramientas, normalizar datos y activar acciones sin intervención humana en cada paso."
+        },
+        {
+          "title": "Soluciones de bases de datos",
+          "description": "Diseñé e implement�� esquemas de bases de datos y capas de consulta para productos orientados al cliente. Desde el principio, me centré en la corrección y la eficiencia de las consultas."
+        },
+        {
+          "title": "Contexto Erasmus+",
+          "description": "Esto no es un proyecto paralelo a distancia: me mudé a Praga para estas prácticas, trabajo de forma híbrida desde la oficina de Buinsoft y estoy integrado en el equipo de producto. Plazos reales, clientes reales."
+        }
+      ],
+      "navPrev": "Anterior: PadelRank",
+      "navHome": "Volver a la página principal"
+    },
+    "common": {
+      "back": "Atrás",
+      "allProjects": "Todos los proyectos"
+    }
+  }
+}
