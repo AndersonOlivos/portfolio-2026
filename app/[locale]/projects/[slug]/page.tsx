@@ -92,11 +92,11 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params
   const titles: Record<string, string> = {
-    runffee:   "Runffee — Anderson Olivos",
-    padelrank: "PadelRank — Anderson Olivos",
-    buinsoft:  "Buinsoft — Anderson Olivos",
+    runffee:   "Runffee | Anderson Olivos",
+    padelrank: "PadelRank | Anderson Olivos",
+    buinsoft:  "Buinsoft | Anderson Olivos",
   }
-  return { title: titles[slug] ?? "Project — Anderson Olivos" }
+  return { title: titles[slug] ?? "Project | Anderson Olivos" }
 }
 
 // ─── Page ────────────────────────────────────────────────────────────────────
@@ -140,7 +140,7 @@ export default async function ProjectPage({
     </section>
   )
 
-  // Floating device strip — white-bg images "float" on the page bg via drop-shadow
+  // Floating device strip: white-bg images "float" on the page bg via drop-shadow
   const DeviceStrip = ({ images, wide = false }: { images: { src: string; alt: string }[]; wide?: boolean }) => (
     <div className="px-6 md:px-12 lg:px-24 py-14 border-b border-border">
       {images.length === 1 ? (
@@ -183,7 +183,7 @@ export default async function ProjectPage({
           <span className="text-sm tracking-[0.2em] uppercase font-medium">Anderson Olivos</span>
         </nav>
 
-        {/* Hero — full-bleed image with dark overlay and text on top */}
+        {/* Hero: full-bleed image with dark overlay and text on top */}
         <section className={`relative overflow-hidden border-b border-border flex flex-col justify-end ${s === "buinsoft" ? "min-h-[360px] md:min-h-[460px] bg-black" : "min-h-[550px] md:min-h-[75vh]"}`}>
           {/* Background image */}
           {s === "buinsoft" ? (
@@ -206,7 +206,7 @@ export default async function ProjectPage({
           {/* Gradient overlay: transparent top → dark bottom */}
           <div className={`absolute inset-0 bg-gradient-to-t ${s === "buinsoft" ? "from-black/98 via-black/30 to-transparent" : "from-black/92 via-black/60 to-black/30"}`} />
 
-          {/* Text content — sits above the overlay */}
+          {/* Text content: sits above the overlay */}
           <div className="relative px-6 md:px-12 lg:px-24 pb-16 md:pb-24 pt-32">
             <Reveal immediate>
               <div className="flex flex-wrap items-center gap-4 mb-8">
@@ -260,7 +260,7 @@ export default async function ProjectPage({
           </div>
         </section>
 
-        {/* Confidential banner — buinsoft only */}
+        {/* Confidential banner: buinsoft only */}
         {s === "buinsoft" && (
           <Reveal>
             <section className="px-6 md:px-12 lg:px-24 py-10 bg-accent/10 border-b border-border">
@@ -281,10 +281,10 @@ export default async function ProjectPage({
           </div>
         </SectionGrid>
 
-        {/* Early device strip — after overview */}
+        {/* Early device strip: after overview */}
         {earlyGallery.length > 0 && <DeviceStrip images={earlyGallery} wide={s === "padelrank"} />}
 
-        {/* Before / After — buinsoft only */}
+        {/* Before / After: buinsoft only */}
         {s === "buinsoft" && (
           <Reveal>
             <section className="px-6 md:px-12 lg:px-24 py-16 border-b border-border">
@@ -294,10 +294,10 @@ export default async function ProjectPage({
 
               {/* Grid: [old] [arrow] [new] on desktop, stacked on mobile */}
               <div className="grid md:grid-cols-[1fr_56px_1fr] gap-6 items-center">
-                {/* Old — WordPress */}
+                {/* Old: WordPress */}
                 <div className="flex flex-col gap-4">
                   <span className="text-[10px] tracking-[0.25em] uppercase text-muted-foreground">
-                    Before — WordPress
+                    Before (WordPress)
                   </span>
                   <div className="relative">
                     <Image
@@ -327,10 +327,10 @@ export default async function ProjectPage({
                   </div>
                 </div>
 
-                {/* New — My build */}
+                {/* New: My build */}
                 <div className="flex flex-col gap-4">
                   <span className="text-[10px] tracking-[0.25em] uppercase text-accent">
-                    After — My Build
+                    After (My Build)
                   </span>
                   <Image
                     src="/buinsoft/buinsoft-new-laptop.png"
@@ -357,7 +357,7 @@ export default async function ProjectPage({
                   <ul className="space-y-2">
                     {layer.items.map((item) => (
                       <li key={item} className="text-sm flex items-center gap-2">
-                        <span className="text-accent text-xs">—</span>
+                        <span className="text-accent text-xs">•</span>
                         {item}
                       </li>
                     ))}
@@ -368,7 +368,7 @@ export default async function ProjectPage({
           </div>
         </SectionGrid>
 
-        {/* Demo GIF — padelrank only, after stack */}
+        {/* Demo GIF: padelrank only, after stack */}
         {video && (
           <Reveal>
             <section className="px-6 md:px-12 lg:px-24 py-16 border-b border-border flex justify-center">
@@ -384,7 +384,7 @@ export default async function ProjectPage({
           </Reveal>
         )}
 
-        {/* Visual showcase — buinsoft mobile + dark mode, after stack */}
+        {/* Visual showcase: buinsoft mobile + dark mode, after stack */}
         {s === "buinsoft" && (
           <section className="px-6 md:px-12 lg:px-24 py-16 border-b border-border">
             <span className="text-[10px] tracking-[0.35em] uppercase text-muted-foreground block mb-10">
@@ -438,7 +438,7 @@ export default async function ProjectPage({
           </div>
         </SectionGrid>
 
-        {/* Late device strip — after features */}
+        {/* Late device strip: after features */}
         {lateGallery.length > 0 && <DeviceStrip images={lateGallery} wide={s === "padelrank"} />}
 
         {/* Learned / AI reflection */}

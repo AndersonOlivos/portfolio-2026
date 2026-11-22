@@ -82,7 +82,7 @@ export function Hero() {
 
       {/* Hero Content */}
       <div className="flex-1 grid lg:grid-cols-[1fr_1.1fr] gap-12 lg:gap-20 items-stretch">
-        {/* Left — Portrait */}
+        {/* Left: Portrait */}
         <motion.div
           className="order-2 lg:order-1 lg:flex lg:flex-col lg:justify-center lg:h-full"
           initial={{ opacity: 0, scale: 0.97 }}
@@ -106,7 +106,7 @@ export function Hero() {
           </div>
         </motion.div>
 
-        {/* Right — Text */}
+        {/* Right: Text */}
         <div className="order-1 lg:order-2 flex flex-col justify-center">
           <motion.div
             className="flex items-center gap-2 mb-8 text-muted-foreground"

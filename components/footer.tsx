@@ -81,7 +81,7 @@ export function Footer() {
             <li>
               <a href="https://github.com/AndersonOlivos" target="_blank" rel="noopener noreferrer" className="text-sm hover:text-accent transition-colors duration-200 inline-flex items-center gap-2">
                 <Github className="w-4 h-4 shrink-0" />
-                GitHub — AndersonOlivos
+                GitHub (AndersonOlivos)
               </a>
             </li>
             <li>

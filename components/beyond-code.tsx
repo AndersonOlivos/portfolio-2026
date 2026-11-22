@@ -18,15 +18,15 @@ const viewport = { once: true, margin: "-8%" }
 // Photos OF Anderson
 const personalPhotos = [
   { src: "/beyond/guitarra.jpg", alt: "Playing guitar" },
-  { src: "/beyond/yo-foto.JPEG", alt: "Taking photos" },
+  { src: "/beyond/yo-foto.jpeg", alt: "Taking photos" },
 ]
 
 // Photos TAKEN by Anderson (last one is horizontal)
 const myPhotos = [
   { src: "/beyond/fotografia-1.jpg", alt: "Photo by Anderson" },
-  { src: "/beyond/fotografia-2.JPG", alt: "Photo by Anderson" },
-  { src: "/beyond/fotografia-3.JPG", alt: "Photo by Anderson" },
-  { src: "/beyond/fotografia-4.JPG", alt: "Photo by Anderson", wide: true },
+  { src: "/beyond/fotografia-2.jpg", alt: "Photo by Anderson" },
+  { src: "/beyond/fotografia-3.jpg", alt: "Photo by Anderson" },
+  { src: "/beyond/fotografia-4.jpg", alt: "Photo by Anderson", wide: true },
 ]
 
 export function BeyondCode() {
@@ -113,7 +113,7 @@ export function BeyondCode() {
         ))}
       </div>
 
-      {/* Photos — two clearly labelled groups */}
+      {/* Photos: two clearly labelled groups */}
       <motion.div
         className="space-y-12"
         variants={fadeUp}

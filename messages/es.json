@@ -29,11 +29,11 @@
     "items": {
       "runffee": {
         "role": "Jefe de equipo",
-        "description": "Aplicación web que motiva a la gente a correr —individualmente o en grupo— y recompensa la actividad con descuentos en cafeterías cercanas. Lideré un equipo de 4 personas durante 6 semanas: asignación de tareas, revisiones de sprint y defensa final. Recibí elogios de mis profesores por mi originalidad y diseño."
+        "description": "Aplicación web que motiva a la gente a correr (individualmente o en grupo) y recompensa la actividad con descuentos en cafeterías cercanas. Lideré un equipo de 4 personas durante 6 semanas: asignación de tareas, revisiones de sprint y defensa final. Recibí elogios de mis profesores por mi originalidad y diseño."
       },
       "padelrank": {
         "role": "Desarrollador independiente",
-        "description": "Plataforma de ranking social para pádel — construida porque juego el deporte y las herramientas que quería no existían. Los jugadores se valoran entre sí con estrellas del 1 al 5, generando rankings dinámicos por categoría. Panel de administración completo con KPIs, análisis por categoría y moderación de contenido."
+        "description": "Plataforma de ranking social para pádel que creé porque practico este deporte y no encontraba las herramientas que quería. Los jugadores se valoran entre sí con estrellas del 1 al 5, generando rankings dinámicos por categoría. Panel de administración completo con KPIs, análisis por categoría y moderación de contenido."
       },
       "buinsoft": {
         "role": "Desarrollador · Erasmus+",
@@ -125,7 +125,7 @@
         "current": true
       },
       {
-        "degree": "DAW — Desarrollo de aplicaciones web",
+        "degree": "DAW (Desarrollo de aplicaciones web)",
         "institution": "EPSF Ntra. Sra. de los Reyes",
         "year": "2024-2026",
         "note": "Matrícula de Honor",
@@ -133,7 +133,7 @@
         "current": false
       },
       {
-        "degree": "ASIR — Administración de sistemas y redes",
+        "degree": "ASIR (Administración de sistemas y redes)",
         "institution": "IES Antonio Machado",
         "year": "2022-2024",
         "note": "Matrícula de Honor",
@@ -182,7 +182,7 @@
       "Cocina",
       "Libros"
     ],
-    "spiritText": "Si me preguntas por un plan, depende del mood — mantita y Harry Potter en un día de lluvia, o a mitad de una montaña antes del mediodía. Tengo esa manía de querer aprenderlo todo a la vez: guitarra, fotografía, cocina... la lista no para de crecer."
+    "spiritText": "Si me preguntas por un plan, depende del mood: mantita y Harry Potter en un día de lluvia, o a mitad de una montaña antes del mediodía. Tengo esa manía de querer aprenderlo todo a la vez: guitarra, fotografía, cocina... la lista no para de crecer."
   },
   "footer": {
     "sectionLabel": "Conectemos",
@@ -240,26 +240,26 @@
     },
     "padelrank": {
       "badge1": "Proyecto personal",
-      "tagline": "Una plataforma de ranking social para pádel construida porque los rankings oficiales solo cuentan puntos de torneo — PadelRank captura lo que los aficionados realmente piensan: técnica, carisma, evolución. Impulsada por la comunidad, basada en opiniones, construida con auténtica pasión por el deporte.",
+      "tagline": "Una plataforma de ranking social para pádel construida porque los rankings oficiales solo cuentan puntos de torneo. PadelRank captura lo que los aficionados realmente piensan: técnica, carisma, evolución. Impulsada por la comunidad, basada en opiniones, construida con auténtica pasión por el deporte.",
       "githubBtn": "GitHub",
       "overviewLabel": "Descripción general",
-      "overview1": "PadelRank es una plataforma web interactiva para la comunidad del pádel. En lugar de rankings basados en torneos, genera rankings dinámicos a partir de reseñas de usuarios — los jugadores se valoran entre sí del 1 al 5 estrellas, con reseñas de texto, para profesionales y amateurs.",
-      "overview2": "El sistema garantiza la unicidad del voto a nivel de datos: un usuario, una valoración por jugador, sin excepciones. Los jugadores se pueden buscar y filtrar por categoría — Premier Padel, 1ª División, 2ª División y más.",
-      "overview3": "Lo construí yo solo, desde el esquema MySQL hasta la interfaz, porque juego al pádel de forma competitiva y quería una plataforma que reflejara la opinión de la comunidad — no solo los palmarés. Cada detalle del dominio está integrado, no añadido a posteriori.",
+      "overview1": "PadelRank es una plataforma web interactiva para la comunidad del pádel. En lugar de rankings basados en torneos, genera rankings dinámicos a partir de reseñas de usuarios. Los jugadores se valoran entre sí con entre 1 y 5 estrellas, con reseñas de texto, para profesionales y amateurs.",
+      "overview2": "El sistema garantiza la unicidad del voto a nivel de datos: un usuario, una valoración por jugador, sin excepciones. Los jugadores se pueden buscar y filtrar por categoría (Premier Padel, 1ª División, 2ª División y más).",
+      "overview3": "Lo construí yo solo, desde el esquema MySQL hasta la interfaz, porque juego al pádel de forma competitiva y quería una plataforma que reflejara la opinión de la comunidad más allá de los palmarés. Cada detalle del dominio está integrado, no añadido a posteriori.",
       "stackLabel": "Stack",
       "featuresLabel": "Características principales",
       "galleryLabel": "Pantallas",
       "learnedLabel": "Lo que aprendí",
-      "learned1": "Trabajar con Symfony me enseñó el valor de un framework estructurado y orientado a convenciones. El ORM Doctrine me obligó a pensar en los patrones de acceso desde el principio — un diseño de esquema correcto ahorra horas de refactorización.",
+      "learned1": "Trabajar con Symfony me enseñó el valor de un framework estructurado y orientado a convenciones. El ORM Doctrine me obligó a pensar en los patrones de acceso desde el principio. Un diseño de esquema correcto ahorra horas de refactorización.",
       "learned2": "El panel de administración fue el reto más interesante: agregar KPIs en tiempo real (total de jugadores, total de reseñas, detección del MVP) requirió un diseño cuidadoso de consultas. Aprendí mucho sobre patrones eficientes de GROUP BY y subconsultas en MySQL.",
       "features": [
         {
           "title": "Sistema de valoración por estrellas",
-          "description": "Los usuarios registrados valoran a los jugadores del 1 al 5 con reseñas opcionales. Las valoraciones alimentan directamente los cálculos de ranking dinámico — la plataforma muestra a quién realmente valora más la comunidad."
+          "description": "Los usuarios registrados valoran a los jugadores del 1 al 5 con reseñas opcionales. Las valoraciones alimentan directamente los cálculos de ranking dinámico. La plataforma muestra a quién realmente valora más la comunidad."
         },
         {
           "title": "Integridad del voto",
-          "description": "Cada usuario solo puede valorar a un jugador específico una vez. Aplicado tanto a nivel de aplicación como de base de datos — sin votos duplicados, sin manipulación de rankings."
+          "description": "Cada usuario solo puede valorar a un jugador específico una vez. La aplicación y la base de datos aplican esta regla para impedir votos duplicados y evitar la manipulación de los rankings."
         },
         {
           "title": "Filtrado por categorías",
