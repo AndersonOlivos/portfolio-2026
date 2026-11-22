@@ -69,7 +69,7 @@ export function Hero() {
           <button
             onClick={() => setMenuOpen(true)}
             className="text-sm tracking-[0.15em] uppercase hover:text-accent transition-colors duration-200"
-            aria-label="Open menu"
+            aria-label={t("nav.menu")}
           >
             {t("nav.menu")}
           </button>
@@ -100,7 +100,7 @@ export function Hero() {
             <div className="absolute bottom-0 right-0 w-20 h-20 bg-accent" />
             <div className="absolute bottom-6 left-6">
               <span className="text-[10px] tracking-[0.25em] uppercase text-background/70 bg-foreground/80 px-2 py-1 w-fit backdrop-blur-sm">
-                Based in Prague
+                {t("hero.portraitLocation")}
               </span>
             </div>
           </div>
@@ -149,7 +149,7 @@ export function Hero() {
             animate="visible"
           >
             {t("hero.descriptionPre")}{" "}
-            <span className="text-foreground font-medium">{t("hero.descriptionHighlight1")}</span>{" "}
+            <span className="text-foreground font-medium">{t("hero.descriptionHighlight1")}.</span>{" "}
             {t("hero.descriptionMid")}{" "}
             <span className="text-foreground font-medium">{t("hero.descriptionHighlight2")}</span>.
           </motion.p>

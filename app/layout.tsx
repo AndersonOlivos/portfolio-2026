@@ -7,26 +7,19 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist-sans", display
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", display: "swap" })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://anderolivos.es"),
   title: "Anderson Olivos Gamarra | Developer & Data Science Student",
   description:
-    "Software builder specializing in AI-assisted development and data-driven architecture. Based in Prague, Czechia.",
+    "Junior software developer and Data Science student at UOC. Based in Seville, Spain.",
   icons: {
     icon: [{ url: "/logoPortfolio.svg", type: "image/svg+xml" }],
   },
   openGraph: {
     title: "Anderson Olivos Gamarra | Developer & Data Science Student",
     description:
-      "Software builder specializing in AI-assisted development and data-driven architecture. Based in Prague, Czechia.",
-    url: "https://anderolivos.com",
+      "Junior software developer and Data Science student at UOC. Based in Seville, Spain.",
+    url: "https://anderolivos.es",
     siteName: "Anderson Olivos Gamarra",
-    images: [
-      {
-        url: "https://anderolivos.com/preview.png",
-        width: 1200,
-        height: 630,
-        alt: "Anderson Olivos Gamarra | Developer & Data Science Student",
-      },
-    ],
     locale: "en_US",
     type: "website",
   },
@@ -34,8 +27,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Anderson Olivos Gamarra | Developer & Data Science Student",
     description:
-      "Software builder specializing in AI-assisted development and data-driven architecture. Based in Prague, Czechia.",
-    images: ["https://anderolivos.com/preview.png"],
+      "Junior software developer and Data Science student at UOC. Based in Seville, Spain.",
+    images: ["/opengraph-image.png"],
   },
 }
 

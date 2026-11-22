@@ -4,9 +4,9 @@ import { motion } from "framer-motion"
 import { useTranslations } from "next-intl"
 
 const experienceData = [
-  { id: "01", key: "buinsoft", company: "BUINSOFT TECHNOLOGY", period: "Mar 2026 — Present", tags: ["AI Agents", "LLMs", "Claude API", "Automation", "Web Dev"], highlight: true },
-  { id: "02", key: "scalpers", company: "SCALPERS", period: "Mar 2024 — Sep 2024", tags: ["Odoo", "ERP Systems", "Hardware Support", "Technical Support", "E-commerce"], highlight: false },
-  { id: "03", key: "nh", company: "NH HOTELS & RESORTS", period: "Oct 2021 — Mar 2026", tags: ["Team Coordination", "Customer Relations", "High-pressure Environments"], highlight: false },
+  { id: "01", key: "buinsoft", company: "BUINSOFT TECHNOLOGY", tags: ["Next.js", "React", "TypeScript", "WordPress"] },
+  { id: "02", key: "scalpers", company: "SCALPERS", tags: ["Odoo", "ERP Systems", "Hardware Support", "Technical Support", "E-commerce"] },
+  { id: "03", key: "nh", company: "NH HOTELS & RESORTS", tags: ["Team Coordination", "Customer Relations", "High-pressure Environments"] },
 ]
 
 const fadeUp = {
@@ -61,16 +61,9 @@ export function Experience() {
               <div className="absolute left-0 top-14 w-2.5 h-2.5 -translate-x-[5px] bg-background border border-border group-hover:bg-accent group-hover:border-accent transition-colors duration-300 hidden md:block" />
 
               <div className="md:pl-8">
-                <div className="flex items-center gap-3 mb-3">
-                  <span className="text-[10px] tracking-[0.3em] uppercase text-muted-foreground">
-                    {exp.period}
-                  </span>
-                  {exp.highlight && (
-                    <span className="text-[10px] tracking-[0.2em] uppercase bg-accent text-accent-foreground px-2 py-0.5">
-                      {t("current")}
-                    </span>
-                  )}
-                </div>
+                <p className="mb-3 text-[10px] tracking-[0.3em] uppercase text-muted-foreground">
+                  {t(`jobs.${exp.key}.period`)}
+                </p>
                 <p className="text-xs tracking-[0.15em] uppercase text-muted-foreground leading-relaxed">
                   {t(`jobs.${exp.key}.location`)}
                   <br />

@@ -1,7 +1,7 @@
 "use client"
 
 import { ArrowUpRight, Download, Github, Linkedin, Mail } from "lucide-react"
-import { useTranslations } from "next-intl"
+import { useLocale, useTranslations } from "next-intl"
 import { motion } from "framer-motion"
 
 const fadeUp = {
@@ -17,6 +17,7 @@ const viewport = { once: true, margin: "-8%" }
 
 export function Footer() {
   const t = useTranslations("footer")
+  const cvLanguage = useLocale() === "es" ? "es" : "en"
 
   return (
     <footer id="contact" className="px-6 md:px-12 lg:px-24 py-24 md:py-32 border-t border-border">
@@ -45,7 +46,7 @@ export function Footer() {
             <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1" />
           </a>
           <a
-            href="/cv/OlivosGamarraAnderson_en.pdf"
+            href={`/cv/OlivosGamarraAnderson_${cvLanguage}.pdf`}
             download
             className="group inline-flex items-center gap-3 border border-border px-8 py-4 text-sm tracking-[0.2em] uppercase font-medium hover:border-accent hover:text-accent transition-colors duration-200"
           >
@@ -119,7 +120,7 @@ export function Footer() {
         viewport={viewport}
       >
         <span className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
-          © {new Date().getFullYear()} Anderson Olivos Gamarra · Prague
+          © {new Date().getFullYear()} Anderson Olivos Gamarra · {t("location")}
         </span>
         <span className="text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
           {t("builtWith")}

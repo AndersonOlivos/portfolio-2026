@@ -9,15 +9,16 @@
     "beyond": "Beyond"
   },
   "hero": {
-    "location": "Prague, Czechia — Open to relocation",
-    "descriptionPre": "Shipping AI-driven software at Buinsoft in Prague —",
-    "descriptionHighlight1": "LLMs & automation",
-    "descriptionMid": "where others use boilerplate. Data Science undergrad at UOC. Full-stack roots in",
-    "descriptionHighlight2": "Angular, Spring Boot & React",
+    "location": "Seville, Spain · Open to relocation",
+    "descriptionPre": "Junior developer with experience in",
+    "descriptionHighlight1": "web development and IT support",
+    "descriptionMid": "I study Data Science at UOC and have worked with",
+    "descriptionHighlight2": "Java, Spring Boot, Angular and React",
     "cta": "Selected Work",
     "ctaSecondary": "Experience",
     "scroll": "Scroll",
-    "siteTag": "anderolivos.com — 2025"
+    "siteTag": "anderolivos.es",
+    "portraitLocation": "Seville, Spain"
   },
   "projects": {
     "sectionLabel": "Selected Work",
@@ -36,7 +37,7 @@
       },
       "buinsoft": {
         "role": "Developer · Erasmus+",
-        "description": "AI-assisted web solutions built during Erasmus+ internship at Buinsoft, Prague. Shipping efficient products using LLMs, AI agents, and automation platforms — rethinking the traditional build process from the ground up."
+        "description": "From March to May 2026, I contributed to two sites using Next.js, React and TypeScript at Buinsoft in Prague. I helped rebuild the company website from WordPress using AI-assisted development tools."
       }
     }
   },
@@ -44,25 +45,27 @@
     "sectionLabel": "Professional Track",
     "title": "Experience",
     "countSuffix": "Positions",
-    "current": "Current",
     "jobs": {
       "buinsoft": {
-        "role": "AI & Web Developer Intern",
+        "role": "Web Development Intern · Erasmus+",
         "location": "Prague, Czechia · Hybrid",
         "type": "Erasmus+ Internship",
-        "description": "Erasmus+ internship building smart web and database solutions. Instead of traditional manual coding, I design and ship using modern AI agents, LLMs, and automation platforms — faster cycles, leaner codebases, higher output. Working directly on client-facing products and internal tooling."
+        "description": "From March to May 2026, I contributed to two sites using Next.js, React and TypeScript at Buinsoft in Prague. I helped rebuild the company website from WordPress using AI-assisted development tools.",
+        "period": "Mar 2026 – May 2026"
       },
       "scalpers": {
         "role": "IT Support Intern & E-commerce Ops",
         "location": "Seville, Spain · On-site",
         "type": "FP Dual + Part-time · 7 months",
-        "description": "Two-phase role at a premium fashion brand (100M€+ revenue). First as IT intern: configured and maintained store hardware — PDA terminals, TPV systems, RFID readers, laptops — and handled hardware/software incidents for retail stores and HQ. Then joined the E-commerce department, working with ERP platforms (Odoo, Madre) and supporting customer operations."
+        "description": "Two-phase role at a premium fashion brand (100M€+ revenue). First as IT intern: configured and maintained store hardware — PDA terminals, TPV systems, RFID readers, laptops — and handled hardware/software incidents for retail stores and HQ. Then joined the E-commerce department, working with ERP platforms (Odoo, Madre) and supporting customer operations.",
+        "period": "Mar 2024 – Sep 2024"
       },
       "nh": {
         "role": "Hospitality Professional",
         "location": "Seville, Spain · On-site",
         "type": "Part-time · 4.5 years",
-        "description": "Long-term role that built the foundations I use every day in tech: working under pressure, clear communication, empathy-first problem solving. The kind of soft skills no bootcamp teaches."
+        "description": "Long-term role that built the foundations I use every day in tech: working under pressure, clear communication, empathy-first problem solving. The kind of soft skills no bootcamp teaches.",
+        "period": "Oct 2021 – Mar 2026"
       }
     }
   },
@@ -81,10 +84,10 @@
       "Python",
       "SQL · PostgreSQL · MySQL",
       "REST APIs / WebSockets",
-      "Docker / Git / CI-CD",
-      "AI Agents / LLMs / Claude API",
+      "Docker / Git",
+      "AI-assisted development tools",
       "HTML5 / CSS / Tailwind",
-      "PHP / Oracle DB",
+      "PHP / Symfony",
       "Network Admin (ASIR)",
       "Odoo ERP"
     ],
@@ -108,9 +111,9 @@
     ],
     "education": [
       {
-        "degree": "B.Sc. Data Science",
+        "degree": "Bachelor’s Degree in Data Science",
         "institution": "Universitat Oberta de Catalunya (UOC)",
-        "year": "Feb 2026 — 2028",
+        "year": "Feb 2026 – expected 2029",
         "note": "In progress",
         "honor": false,
         "current": true
@@ -121,7 +124,7 @@
         "year": "2024 — 2026",
         "note": "Distinction (Top Grade)",
         "honor": true,
-        "current": true
+        "current": false
       },
       {
         "degree": "ASIR — Sys. Admin & Networks",
@@ -154,7 +157,13 @@
     "dishNote": "Peruvian classic",
     "photosLabel": "Through My Lens",
     "interestsLabel": "What I'm Into",
-    "interests": ["Padel", "Photography", "Guitar", "Cooking", "Books"],
+    "interests": [
+      "Padel",
+      "Photography",
+      "Guitar",
+      "Cooking",
+      "Books"
+    ],
     "spiritText": "Ask me about plans and it depends on my mood — a blanket and Harry Potter on a rainy day, or halfway up a mountain by noon. I have this thing about wanting to learn everything at once: guitar, photography, cooking... the list keeps growing."
   },
   "footer": {
@@ -169,7 +178,8 @@
     "cvLabel": "CV",
     "cvEn": "English version",
     "cvEs": "Spanish version",
-    "builtWith": "Built with Next.js · Tailwind · Framer Motion"
+    "builtWith": "Built with Next.js · Tailwind · Framer Motion",
+    "location": "Seville, Spain"
   },
   "pages": {
     "runffee": {
@@ -247,38 +257,38 @@
     },
     "buinsoft": {
       "badge1": "Erasmus+ Internship",
-      "tagline": "AI-assisted web and database development at Buinsoft Technology in Prague. The premise: use LLMs, AI agents, and automation platforms to ship better software faster — not as a gimmick, but as a genuine workflow shift.",
-      "confidentialNote": "This internship is ongoing. Specific client project details are kept confidential. This page describes my approach, tooling, and what I've built in general terms.",
+      "tagline": "Web development with Next.js, React and TypeScript during my Erasmus+ internship in Prague.",
+      "confidentialNote": "The internship ended in May 2026. This case study covers my contribution and the company website redesign. Details of client projects remain confidential.",
       "confidentialLabel": "Note:",
       "overviewLabel": "Overview",
-      "overview1": "Buinsoft is a software consultancy in Prague. As an Erasmus+ intern, I joined their development team working directly on client products — web applications, database solutions, and internal tools.",
-      "overview2": "The defining characteristic of this role is the approach to development: we use modern AI agents, LLMs, and automation platforms as core tools — not as assistants but as collaborators in the build process. This changes the pace and scope of what's possible significantly.",
-      "overview3": "The result: leaner codebases, faster iteration, and more time spent on architecture and product thinking rather than boilerplate.",
+      "overview1": "During my Erasmus+ internship at Buinsoft, a software consultancy in Prague, I contributed to two websites using Next.js, React and TypeScript.",
+      "overview2": "One of my assignments was helping rebuild the company website, which previously used WordPress. The screenshots show the previous site and the version I contributed to.",
+      "overview3": "The work covered mobile and desktop views. I used AI-assisted development tools during implementation.",
       "toolingLabel": "Tooling",
-      "featuresLabel": "What I'm doing",
-      "aiLabel": "On AI-driven dev",
-      "ai1": "There's a version of this that's just hype — prompt an LLM, paste the output, call it done. That's not what this is. The skill is knowing what to ask for, how to evaluate the output, and when to push back.",
-      "ai2": "The developers who will thrive in the next 5 years aren't the ones who ignore AI, and they're not the ones who outsource their thinking to it. They're the ones who build a mental model of what these tools are good at, and use them precisely there.",
-      "ai3": "That's what I'm developing here. A working understanding of AI-assisted development as a production discipline, not a demo skill.",
+      "featuresLabel": "My contribution",
+      "aiLabel": "What I learned about AI-assisted development",
+      "ai1": "AI-assisted tools helped me explore implementation options during web development.",
+      "ai2": "I evaluated suggestions against the component and the behaviour the page needed.",
+      "ai3": "The rebuild showed me how that work fits into a real website with mobile and desktop views.",
       "ctaTitle": "Interested in this approach?",
       "ctaText": "I'm open to discussing how AI-assisted development fits into your team's workflow. Let's talk.",
       "ctaBtn": "Get in touch",
       "features": [
         {
-          "title": "AI-First Development",
-          "description": "Instead of writing boilerplate manually, I use AI agents and LLMs to generate, review, and refine code at a pace that traditional methods can't match. The output quality is higher, the iteration cycles are shorter."
+          "title": "Migration from WordPress",
+          "description": "I helped rebuild the company website using Next.js, React and TypeScript."
         },
         {
-          "title": "Automation Pipelines",
-          "description": "Built automated workflows that reduce repetitive manual tasks for the team — connecting tools, normalizing data, and triggering actions without human intervention at each step."
+          "title": "Web development",
+          "description": "I contributed to two websites during the Erasmus+ internship."
         },
         {
-          "title": "Database Solutions",
-          "description": "Designed and implemented database schemas and query layers for client-facing products. Focus on correctness and query efficiency from the start."
+          "title": "Responsive design",
+          "description": "The case study shows examples of the site on mobile and desktop."
         },
         {
-          "title": "Erasmus+ Context",
-          "description": "This is not a remote side project — I relocated to Prague for this internship, work hybrid from the Buinsoft office, and am embedded in the actual product team. Real deadlines, real clients."
+          "title": "AI-assisted development",
+          "description": "I used development assistants during web implementation."
         }
       ],
       "navPrev": "Prev: PadelRank",

@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteBase /
+
+# Serve the HTML emitted by Next.js for extensionless portfolio routes.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(en|es|(?:(?:en|es)/)?projects/[a-z0-9-]+)/?$ $1.html [END]

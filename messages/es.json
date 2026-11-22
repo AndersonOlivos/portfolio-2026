@@ -9,15 +9,16 @@
     "beyond": "Más allá"
   },
   "hero": {
-    "location": "Praga, República Checa — Abierto a la reubicación",
-    "descriptionPre": "Desarrollando software con IA en Buinsoft, Praga —",
-    "descriptionHighlight1": "LLMs y automatización",
-    "descriptionMid": "donde otros usan boilerplate. Estudiante de Ciencia de Datos en la UOC. Base full-stack en",
-    "descriptionHighlight2": "Angular, Spring Boot y React",
+    "location": "Sevilla, España · Disponibilidad para traslado",
+    "descriptionPre": "Desarrollador júnior con experiencia en",
+    "descriptionHighlight1": "desarrollo web y soporte IT",
+    "descriptionMid": "Estudio Ciencia de Datos en la UOC y he trabajado con",
+    "descriptionHighlight2": "Java, Spring Boot, Angular y React",
     "cta": "Trabajos seleccionados",
     "ctaSecondary": "Experiencia",
-    "scroll": "Scroll",
-    "siteTag": "anderolivos.com — 2025"
+    "scroll": "Desplazar",
+    "siteTag": "anderolivos.es",
+    "portraitLocation": "Sevilla, España"
   },
   "projects": {
     "sectionLabel": "Trabajos seleccionados",
@@ -36,7 +37,7 @@
       },
       "buinsoft": {
         "role": "Desarrollador · Erasmus+",
-        "description": "Soluciones web con asistencia de IA desarrolladas durante una pasantía Erasmus+ en Buinsoft, Praga. Lanzamiento de productos eficientes mediante modelos de lógica de negocio (LLM), agentes de IA y plataformas de automatización: una reinvención del proceso de desarrollo tradicional desde cero."
+        "description": "De marzo a mayo de 2026 contribuí a dos sitios con Next.js, React y TypeScript en Buinsoft, en Praga. Participé en la reconstrucción del sitio corporativo, antes en WordPress, con herramientas de desarrollo asistido por IA."
       }
     }
   },
@@ -44,25 +45,27 @@
     "sectionLabel": "Trayectoria profesional",
     "title": "Experiencia",
     "countSuffix": "Puestos",
-    "current": "Actual",
     "jobs": {
       "buinsoft": {
-        "role": "Becario/a de IA y desarrollo web",
+        "role": "Becario de desarrollo web · Erasmus+",
         "location": "Praga, República Checa · Híbrido",
         "type": "Prácticas Erasmus+",
-        "description": "Prácticas Erasmus+ en el desarrollo de soluciones web y de bases de datos inteligentes. En lugar de la codificación manual tradicional, diseño e implemento utilizando agentes de IA modernos, modelos de lógica de negocio (LLM) y plataformas de automatización: ciclos más rápidos, bases de código más optimizadas y mayor productividad. Trabajo directamente en productos para clientes y herramientas internas."
+        "description": "De marzo a mayo de 2026 contribuí a dos sitios con Next.js, React y TypeScript en Buinsoft, en Praga. Participé en la reconstrucción del sitio corporativo, antes en WordPress, con herramientas de desarrollo asistido por IA.",
+        "period": "mar. 2026 – may. 2026"
       },
       "scalpers": {
         "role": "Becario/a de Soporte Informático y Operaciones de Comercio Electrónico",
         "location": "Sevilla, España · En el lugar",
         "type": "FP Dual + Tiempo parcial · 7 meses",
-        "description": "Experiencia laboral en dos fases en una marca de moda de alta gama (más de 100 millones de euros en ingresos). Primero, como becario de informática: configuré y mantuve el hardware de las tiendas (terminales PDA, sistemas TPV, lectores RFID, portátiles) y gestioné incidencias de hardware y software tanto en las tiendas como en la sede central. Posteriormente, me incorporé al departamento de comercio electrónico, donde trabajé con plataformas ERP (Odoo, Madre) y presté soporte a las operaciones de atención al cliente."
+        "description": "Experiencia laboral en dos fases en una marca de moda de alta gama (más de 100 millones de euros en ingresos). Primero, como becario de informática: configuré y mantuve el hardware de las tiendas (terminales PDA, sistemas TPV, lectores RFID, portátiles) y gestioné incidencias de hardware y software tanto en las tiendas como en la sede central. Posteriormente, me incorporé al departamento de comercio electrónico, donde trabajé con plataformas ERP (Odoo, Madre) y presté soporte a las operaciones de atención al cliente.",
+        "period": "mar. 2024 – sept. 2024"
       },
       "nh": {
         "role": "Profesional de la hostelería",
         "location": "Sevilla, España · En el lugar",
         "type": "Tiempo parcial · 4,5 años",
-        "description": "Un puesto de larga duración que me proporcionó las bases que utilizo a diario en el sector tecnológico: trabajar bajo presión, comunicarme con claridad y resolver problemas con empatía. El tipo de habilidades interpersonales que ningún curso intensivo enseña."
+        "description": "Un puesto de larga duración que me proporcionó las bases que utilizo a diario en el sector tecnológico: trabajar bajo presión, comunicarme con claridad y resolver problemas con empatía. El tipo de habilidades interpersonales que ningún curso intensivo enseña.",
+        "period": "oct. 2021 – mar. 2026"
       }
     }
   },
@@ -81,10 +84,10 @@
       "Python",
       "SQL · PostgreSQL · MySQL",
       "API REST / WebSockets",
-      "Docker / Git / CI/CD",
-      "Agentes de IA / LLM / API de Claude",
+      "Docker / Git",
+      "Herramientas de desarrollo asistido por IA",
       "HTML5 / CSS / Tailwind",
-      "PHP / Base de datos Oracle",
+      "PHP / Symfony",
       "Administrador de red (ASIR)",
       "Odoo ERP"
     ],
@@ -114,9 +117,9 @@
     ],
     "education": [
       {
-        "degree": "Licenciatura en Ciencias de Datos",
+        "degree": "Grado en Ciencia de Datos",
         "institution": "Universitat Oberta de Catalunya (UOC)",
-        "year": "Febrero de 2026 - 2028",
+        "year": "Feb. 2026 – previsión 2029",
         "note": "En curso",
         "honor": false,
         "current": true
@@ -127,7 +130,7 @@
         "year": "2024-2026",
         "note": "Matrícula de Honor",
         "honor": true,
-        "current": true
+        "current": false
       },
       {
         "degree": "ASIR — Administración de sistemas y redes",
@@ -172,7 +175,13 @@
     "dishNote": "Clásico peruano",
     "photosLabel": "A través de mi objetivo",
     "interestsLabel": "Mis intereses",
-    "interests": ["Pádel", "Fotografía", "Guitarra", "Cocina", "Libros"],
+    "interests": [
+      "Pádel",
+      "Fotografía",
+      "Guitarra",
+      "Cocina",
+      "Libros"
+    ],
     "spiritText": "Si me preguntas por un plan, depende del mood — mantita y Harry Potter en un día de lluvia, o a mitad de una montaña antes del mediodía. Tengo esa manía de querer aprenderlo todo a la vez: guitarra, fotografía, cocina... la lista no para de crecer."
   },
   "footer": {
@@ -187,7 +196,8 @@
     "cvLabel": "CV",
     "cvEn": "Versión en inglés",
     "cvEs": "Versión en español",
-    "builtWith": "Desarrollado con Next.js · Tailwind · Framer Motion"
+    "builtWith": "Desarrollado con Next.js · Tailwind · Framer Motion",
+    "location": "Sevilla, España"
   },
   "pages": {
     "runffee": {
@@ -265,38 +275,38 @@
     },
     "buinsoft": {
       "badge1": "Prácticas Erasmus+",
-      "tagline": "Desarrollo web y de bases de datos asistido por IA en Buinsoft Technology, Praga. La premisa: utilizar modelos de aprendizaje automático, agentes de IA y plataformas de automatización para lanzar software de mayor calidad con mayor rapidez; no como una simple estrategia de marketing, sino como un cambio real en el flujo de trabajo.",
-      "confidentialNote": "Esta pasantía está en curso. Los detalles específicos de los proyectos de los clientes se mantienen confidenciales. Esta página describe mi enfoque, las herramientas que utilizo y lo que he desarrollado en términos generales.",
+      "tagline": "Desarrollo web con Next.js, React y TypeScript durante mis prácticas Erasmus+ en Praga.",
+      "confidentialNote": "Las prácticas finalizaron en mayo de 2026. Este caso recoge mi contribución y el rediseño de la web corporativa. Los detalles de proyectos de clientes se mantienen confidenciales.",
       "confidentialLabel": "Nota:",
       "overviewLabel": "Descripción general",
-      "overview1": "Buinsoft es una consultora de software con sede en Praga. Como becario Erasmus+, me uní a su equipo de desarrollo, donde trabajé directamente en productos para clientes: aplicaciones web, soluciones de bases de datos y herramientas internas.",
-      "overview2": "La característica que define este rol es el enfoque de desarrollo: utilizamos agentes de IA modernos, modelos de lógica de negocio (LLM) y plataformas de automatización como herramientas principales, no como asistentes, sino como colaboradores en el proceso de creación. Esto cambia significativamente el ritmo y el alcance de lo que es posible.",
-      "overview3": "El resultado: bases de código más optimizadas, iteraciones más rápidas y más tiempo dedicado a la arquitectura y al pensamiento del producto en lugar de a código repetitivo.",
+      "overview1": "Durante mis prácticas Erasmus+ en Buinsoft, una consultora de software en Praga, contribuí a dos sitios web con Next.js, React y TypeScript.",
+      "overview2": "Uno de los trabajos fue la reconstrucción del sitio corporativo, que antes usaba WordPress. Las capturas muestran el sitio anterior y la versión a la que contribuí.",
+      "overview3": "El trabajo incluyó vistas para móvil y escritorio. Utilicé herramientas de desarrollo asistido por IA durante la implementación.",
       "toolingLabel": "Herramientas",
-      "featuresLabel": "Lo que estoy haciendo",
-      "aiLabel": "Sobre el desarrollo impulsado por IA",
-      "ai1": "Existe una versión de esto que es pura publicidad: se solicita un LLM, se pega el resultado y listo. Pero no se trata de eso. La clave está en saber qué preguntar, cómo evaluar el resultado y cuándo cuestionar.",
-      "ai2": "Los desarrolladores que triunfarán en los próximos 5 años no son los que ignoran la IA ni los que delegan su capacidad de razonamiento en ella. Son los que construyen un modelo mental de las fortalezas de estas herramientas y las utilizan precisamente para eso.",
-      "ai3": "Eso es lo que estoy desarrollando aquí. Un conocimiento práctico del desarrollo asistido por IA como disciplina de producción, no como una habilidad para demostraciones.",
+      "featuresLabel": "Mi contribución",
+      "aiLabel": "Lo que aprendí sobre desarrollo asistido por IA",
+      "ai1": "La asistencia de IA me ayudó a explorar opciones de implementación durante el desarrollo web.",
+      "ai2": "Para evaluar una propuesta, comprobaba si se ajustaba al componente y al comportamiento que necesitaba la página.",
+      "ai3": "La reconstrucción me permitió ver cómo encaja ese trabajo en una aplicación real con vistas para móvil y escritorio.",
       "ctaTitle": "¿Te interesa este enfoque?",
       "ctaText": "Estoy dispuesto a conversar sobre cómo el desarrollo asistido por IA se integra en el flujo de trabajo de su equipo. Hablemos.",
       "ctaBtn": "Ponte en contacto",
       "features": [
         {
-          "title": "Desarrollo con prioridad en la IA",
-          "description": "En lugar de escribir código repetitivo manualmente, utilizo agentes de IA y modelos de lenguaje natural (LLM) para generar, revisar y refinar código a un ritmo que los métodos tradicionales no pueden igualar. La calidad del resultado es superior y los ciclos de iteración son más cortos."
+          "title": "Migración desde WordPress",
+          "description": "Contribuí a reconstruir el sitio corporativo con Next.js, React y TypeScript."
         },
         {
-          "title": "Canalizaciones de automatización",
-          "description": "Se crearon flujos de trabajo automatizados que reducen las tareas manuales repetitivas del equipo: conectar herramientas, normalizar datos y activar acciones sin intervención humana en cada paso."
+          "title": "Desarrollo web",
+          "description": "Participé en dos sitios web durante las prácticas Erasmus+."
         },
         {
-          "title": "Soluciones de bases de datos",
-          "description": "Diseñé e implement�� esquemas de bases de datos y capas de consulta para productos orientados al cliente. Desde el principio, me centré en la corrección y la eficiencia de las consultas."
+          "title": "Diseño adaptable",
+          "description": "Las vistas del caso incluyen ejemplos de la web en móvil y escritorio."
         },
         {
-          "title": "Contexto Erasmus+",
-          "description": "Esto no es un proyecto paralelo a distancia: me mudé a Praga para estas prácticas, trabajo de forma híbrida desde la oficina de Buinsoft y estoy integrado en el equipo de producto. Plazos reales, clientes reales."
+          "title": "Desarrollo asistido por IA",
+          "description": "Usé herramientas de asistencia durante la implementación web."
         }
       ],
       "navPrev": "Anterior: PadelRank",

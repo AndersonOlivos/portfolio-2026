@@ -20,22 +20,20 @@ export function generateStaticParams() {
 
 const stacks: Record<Slug, { category: string; items: string[] }[]> = {
   runffee: [
-    { category: "Frontend",     items: ["Angular 17", "TypeScript", "Hostinger (deploy)"] },
+    { category: "Frontend",     items: ["Angular 20", "TypeScript", "Hostinger (deploy)"] },
     { category: "Backend",      items: ["Spring Boot", "Java 21", "Spring Security + JWT", "JPA / Hibernate", "WebSockets"] },
     { category: "Database",     items: ["PostgreSQL", "Render (cloud)"] },
     { category: "Integrations", items: ["Strava API"] },
   ],
   padelrank: [
-    { category: "Framework",  items: ["Symfony 8", "PHP 8.2+"] },
+    { category: "Framework",  items: ["Symfony 8", "PHP 8.4+"] },
     { category: "Frontend",   items: ["Twig", "Tailwind CSS"] },
     { category: "Database",   items: ["MySQL", "Doctrine ORM"] },
     { category: "Security",   items: ["Symfony Security", "ROLE_USER", "ROLE_ADMIN"] },
   ],
   buinsoft: [
-    { category: "AI Layer",    items: ["Claude API", "AI Agents", "LLM Orchestration"] },
-    { category: "Automation",  items: ["Process Automation", "Workflow tools", "No-code integrations"] },
-    { category: "Web",         items: ["Next.js / React", "TypeScript", "Tailwind CSS"] },
-    { category: "Data",        items: ["PostgreSQL", "REST APIs", "Database design"] },
+    { category: "Web",         items: ["Next.js", "React", "TypeScript"] },
+    { category: "Migration",   items: ["WordPress"] },
   ],
 }
 

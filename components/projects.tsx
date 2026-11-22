@@ -8,8 +8,8 @@ import { useTranslations } from "next-intl"
 
 const projectData = [
   { id: "01", slug: "runffee", key: "runffee", logo: "/runffee/logo-runffee.png", tags: ["Angular", "Spring Boot", "Java 21", "PostgreSQL", "Strava API", "WebSockets", "JWT"], featured: true, year: "2025", github: "https://github.com/AndersonOlivos" },
-  { id: "02", slug: "padelrank", key: "padelrank", logo: "/padelrank/logo-padelrank.png", tags: ["Symfony 8", "PHP 8.2", "MySQL", "Doctrine ORM", "Twig", "Tailwind"], featured: false, year: "2024", github: "https://github.com/AndersonOlivos" },
-  { id: "03", slug: "buinsoft", key: "buinsoft", logo: "/buinsoft/logo-buinsoft.png", tags: ["AI Agents", "LLMs", "Claude API", "Automation", "Web Dev"], featured: false, year: "2026", github: null },
+  { id: "02", slug: "padelrank", key: "padelrank", logo: "/padelrank/logo-padelrank.png", tags: ["Symfony 8", "PHP 8.4+", "MySQL", "Doctrine ORM", "Twig", "Tailwind"], featured: false, year: "2024", github: "https://github.com/AndersonOlivos" },
+  { id: "03", slug: "buinsoft", key: "buinsoft", logo: "/buinsoft/logo-buinsoft.png", tags: ["Next.js", "React", "TypeScript", "WordPress"], featured: false, year: "2026", github: null },
 ]
 
 const fadeUp = {
